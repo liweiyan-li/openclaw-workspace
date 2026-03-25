@@ -1,0 +1,55 @@
+# 忽略子模块
+modelica-platform/
+
+# 忽略技能和扩展
+skills/
+.clawdhub/
+.clawhub/
+
+# 忽略 OpenClaw 状态
+.openclaw/
+
+# 忽略 AI 工作流 (单独管理)
+.ai-workflow/
+
+# 忽略 memory 和 logs
+memory/
+logs/
+
+# 忽略配置文件
+config/
+
+# 忽略临时文件
+*.tmp
+*.bak
+*~
+.DS_Store
+Thumbs.db
+
+# 忽略 Python 缓存
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# 忽略 Node 模块
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# 忽略 IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# 忽略构建产物
+dist/
+build/
+*.egg-info/
